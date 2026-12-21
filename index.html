@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>現金アプリ 試用の手引き</title>
+<meta name="claude:search" content="お店のレジの現金を記録するスマホアプリの試作品を、初めての人が試すための絵つきの手引き。ログインのしかた、開店から提出までの流れ、店長と本部の画面、気づいたことの送り方を、大きな絵と短い言葉で順番に説明する。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161A1D);--ink:light-dark(#172B4D,#E6EDFA);--sub:light-dark(#42526E,#9FADBC);--card:light-dark(#F4F5F7,#1D2125);--line:light-dark(#DFE1E6,#2C333A);--blue:light-dark(#0052CC,#4C9AFF);--soft:light-dark(#E6F0FF,#1C2B41)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+header{background:#172B4D;color:#fff}
+header h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 12px}
+header p{margin:0;color:#DCE6F5;font-size:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.hero svg{width:100%;max-width:300px;justify-self:center}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:24px}
+.rules div{background:rgba(255,255,255,.1);border-radius:10px;padding:14px 16px;color:#fff;font-weight:700}
+.rules span{display:block;font-weight:400;font-size:15px;color:#DCE6F5}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 20px}
+.ids{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.id{background:var(--card);border-radius:12px;padding:18px;border:1px solid var(--line)}
+.id b{display:block;font-size:15px;color:var(--sub);font-weight:400}
+.id .who{font-size:22px;font-weight:700;margin-bottom:8px}
+.id code{font:700 24px/1.3 "Noto Sans JP",monospace;letter-spacing:.04em}
+.id small{display:block;color:var(--sub);font-size:14px;margin-top:6px}
+.steps{display:grid;gap:20px}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border-radius:14px;padding:18px;border:1px solid var(--line)}
+.step svg{width:150px;height:150px}
+.num{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;width:34px;height:34px;text-align:center;line-height:34px;font-weight:700;margin-right:10px}
+.step h3{font-size:22px;margin:0 0 6px;line-height:1.35}
+.step p{margin:0;color:var(--sub)}
+.btn{display:inline-block;background:var(--blue);color:#fff;border-radius:6px;padding:0 10px;font-size:15px;font-weight:700;white-space:nowrap}
+.who-tag{font-size:14px;color:var(--blue);font-weight:700;display:block;margin-bottom:2px}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
+.send div{background:var(--soft);border-radius:12px;padding:18px;font-size:19px;font-weight:700}
+.send span{display:block;font-size:15px;font-weight:400;color:var(--sub)}
+ul{padding-left:1.2em;margin:0}li{margin:6px 0}
+.note{color:var(--sub);font-size:14px;margin-top:14px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero svg{max-width:200px}.step{grid-template-columns:1fr;text-align:left}.step svg{width:120px;height:120px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1>お店の現金アプリを<br>ためしてください</h1>
+   <p>レジのお金を、スマホで毎日記録するアプリの試作品です。15分ほど、自由に触ってみてください。</p>
+   <div class="rules">
+    <div>ぜんぶ作りもの<span>会社・お店・人・金額は架空です</span></div>
+    <div>本物は入れない<span>写真は机の上など、何でもOK</span></div>
+    <div>5回まちがえると15分待ち<span>暗証番号は向井さんから届きます</span></div>
+   </div>
+  </div>
+  <svg viewBox="0 0 200 320" role="img" aria-label="ログイン画面のスマホ">
+   <rect x="20" y="8" width="160" height="304" rx="26" fill="#0B1C38"/>
+   <rect x="30" y="24" width="140" height="272" rx="16" fill="#F4F5F7"/>
+   <rect x="30" y="24" width="140" height="40" rx="16" fill="#172B4D"/><rect x="30" y="48" width="140" height="16" fill="#172B4D"/>
+   <text x="44" y="50" fill="#fff" font-size="12" font-weight="700">店舗の現金</text>
+   <text x="44" y="94" fill="#172B4D" font-size="15" font-weight="700">ログイン</text>
+   <rect x="44" y="108" width="112" height="28" rx="5" fill="#fff" stroke="#C1C7D0"/><text x="52" y="127" fill="#172B4D" font-size="12">staff1</text>
+   <rect x="44" y="146" width="112" height="28" rx="5" fill="#fff" stroke="#C1C7D0"/><text x="52" y="166" fill="#172B4D" font-size="14">●●●●●●</text>
+   <rect x="44" y="188" width="112" height="32" rx="5" fill="#0052CC"/><text x="100" y="209" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">ログインする</text>
+   <rect x="80" y="298" width="40" height="5" rx="2.5" fill="#33415C"/>
+  </svg>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>1. スマホでひらいて、ログイン</h2>
+  <p style="margin:0 0 18px">暗証番号は、向井さんから別に届きます。開くURLは <a href="https://hired-neighborhood-expo-helpful.trycloudflare.com" style="color:var(--blue);font-weight:700;overflow-wrap:anywhere">https://hired-neighborhood-expo-helpful.trycloudflare.com</a> です。開いたら、下のIDと番号を入れてください。人を切り替えるときは、右上の<span class="btn">ログアウト</span>を押します。</p>
+  <div class="ids">
+   <div class="id"><b>お店の人</b><div class="who">スタッフ</div>ID <code>staff1</code><br>番号 <code>別に送ります</code><small>お金を数える・払う・提出する</small></div>
+   <div class="id"><b>お店のまとめ役</b><div class="who">店長</div>ID <code>manager1</code><br>番号 <code>別に送ります</code><small>締めたあとの「直したい」を頼む</small></div>
+   <div class="id"><b>会社</b><div class="who">本部（社長）</div>ID <code>hq1</code><br>番号 <code>別に送ります</code><small>全部のお店を見る・OKを出す</small></div>
+  </div>
+  <p class="note">ホーム画面に置くと、アプリのように開けます（iPhone は共有ボタン →「ホーム画面に追加」）。</p>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap">
+  <h2>2. スタッフで、お店の1日をやってみる</h2>
+  <div class="steps">
+
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#FFF4CC"/><circle cx="75" cy="40" r="16" fill="#FFB400"/><rect x="30" y="66" width="90" height="48" rx="6" fill="#36B37E"/><rect x="38" y="74" width="74" height="32" rx="4" fill="none" stroke="#E3FCEF" stroke-width="3"/><circle cx="75" cy="90" r="9" fill="#E3FCEF"/><circle cx="40" cy="124" r="10" fill="#C1C7D0"/><circle cx="62" cy="128" r="8" fill="#DFA200"/></svg>
+    <div><h3><span class="num">1</span>朝：つり銭を数える</h3><p><span class="btn">開店　つり銭を数える</span> を押して、お札と小銭の枚数を入れます。たとえば 5,000円札を10枚。</p></div>
+   </div>
+
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#FFEBE6"/><path d="M45 30h50v90l-8-6-8 6-8-6-8 6-8-6-10 6z" fill="#fff" stroke="#C1C7D0" stroke-width="2"/><rect x="53" y="44" width="34" height="5" rx="2" fill="#97A0AF"/><rect x="53" y="58" width="26" height="5" rx="2" fill="#97A0AF"/><rect x="53" y="80" width="34" height="8" rx="2" fill="#DE350B"/><rect x="82" y="78" width="46" height="34" rx="7" fill="#172B4D"/><circle cx="105" cy="95" r="10" fill="#4C9AFF"/><rect x="88" y="72" width="14" height="8" rx="2" fill="#172B4D"/></svg>
+    <div><h3><span class="num">2</span>レジから払ったら：領収書をパシャ</h3><p><span class="btn">現金で払った</span> → 金額・お店の名前・買ったものを入れて、領収書を撮って <span class="btn">記録する</span>。</p></div>
+   </div>
+
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#E6F0FF"/><rect x="72" y="34" width="6" height="74" fill="#172B4D"/><rect x="30" y="40" width="90" height="6" rx="3" fill="#172B4D"/><path d="M28 46l-14 30h28z" fill="none" stroke="#172B4D" stroke-width="3"/><path d="M122 46l-14 34h28z" fill="none" stroke="#172B4D" stroke-width="3"/><ellipse cx="28" cy="78" rx="18" ry="5" fill="#0052CC"/><ellipse cx="122" cy="82" rx="18" ry="5" fill="#DE350B"/><rect x="50" y="108" width="50" height="10" rx="4" fill="#172B4D"/></svg>
+    <div><h3><span class="num">3</span>夜：レジのお金を数える</h3><p><span class="btn">閉店　レジを締める</span> → 枚数を入れて <span class="btn">数え終わった</span>。売上の数字と写真を入れて <span class="btn">照合する</span>。数えるのは、朝のつり銭より多いつもりで（例：1万円札を7枚）。ここで初めて「あるべき現金」とのズレが出ます。ズレたら、思い当たることを書いて <span class="btn">締めを確定する</span>。</p></div>
+   </div>
+
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#E3FCEF"/><path d="M30 58l45-24 45 24z" fill="#172B4D"/><rect x="38" y="62" width="10" height="40" fill="#42526E"/><rect x="60" y="62" width="10" height="40" fill="#42526E"/><rect x="80" y="62" width="10" height="40" fill="#42526E"/><rect x="102" y="62" width="10" height="40" fill="#42526E"/><rect x="30" y="102" width="90" height="10" fill="#172B4D"/><circle cx="112" cy="112" r="20" fill="#00875A"/><path d="M102 112l7 7 13-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h3><span class="num">4</span>入金して、提出</h3><p><span class="btn">入金して提出する</span> → 入れた金額を書いて、控えを撮って <span class="btn">入金を記録する</span>。最後に <span class="btn">提出する</span>。これで1日おしまい。</p></div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>3. 店長と本部も、のぞいてみる</h2>
+  <div class="steps">
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#FFF4CC"/><circle cx="40" cy="62" r="14" fill="#42526E"/><rect x="24" y="80" width="32" height="34" rx="12" fill="#42526E"/><path d="M64 80h34" stroke="#0052CC" stroke-width="6" stroke-linecap="round"/><path d="M90 70l12 10-12 10" fill="none" stroke="#0052CC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="104" y="50" width="34" height="60" rx="4" fill="#172B4D"/><rect x="110" y="58" width="8" height="8" fill="#FFE380"/><rect x="124" y="58" width="8" height="8" fill="#FFE380"/><rect x="110" y="74" width="8" height="8" fill="#FFE380"/><rect x="124" y="74" width="8" height="8" fill="#FFE380"/></svg>
+    <div><span class="who-tag">店長（manager1）</span><h3>締めたあとに直すには、本部のOKがいる</h3><p>支払いの <span class="btn">直す・取り消す・履歴</span> から、理由を書いて金額を直してみてください。本部がOKするまで、元の数字のままです。</p></div>
+   </div>
+   <div class="step">
+    <svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="70" fill="#E6F0FF"/><rect x="28" y="34" width="94" height="84" rx="8" fill="#fff" stroke="#C1C7D0" stroke-width="2"/><rect x="38" y="48" width="40" height="8" rx="3" fill="#97A0AF"/><rect x="88" y="46" width="24" height="12" rx="3" fill="#36B37E"/><rect x="38" y="70" width="40" height="8" rx="3" fill="#97A0AF"/><rect x="88" y="68" width="24" height="12" rx="3" fill="#FFAB00"/><rect x="38" y="92" width="40" height="8" rx="3" fill="#97A0AF"/><rect x="88" y="90" width="24" height="12" rx="3" fill="#DE350B"/></svg>
+    <div><span class="who-tag">本部（hq1）</span><h3>全部のお店が、ひと目でわかる</h3><p><span class="btn">提出状況</span> でどのお店が出したか、<span class="btn">締めた後の直し</span> で店長の「直したい」にOKを出せます。<span class="btn">守られなかった記録</span>・<span class="btn">週次レポート</span> も見てみてください。</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--card)">
+ <div class="wrap">
+  <h2>4. 気づいたことを、向井さんへ</h2>
+  <div class="send">
+   <div>どのIDで<span>何をしようとしたか</span></div>
+   <div>何が起きたか<span>画面の写真があるとうれしい</span></div>
+   <div>どうなってほしいか<span>「こうだったら使いやすい」</span></div>
+  </div>
+  <h3 style="margin:28px 0 8px">特に知りたいこと</h3>
+  <ul>
+   <li>お店の人が、説明なしで迷わず使えそうか</li>
+   <li>スマホで、ボタンや文字が見やすいか</li>
+   <li>止まったところ、意味が分からなかったところ</li>
+   <li>本当のお店で使うなら、足りないこと・いらないこと</li>
+  </ul>
+  <h3 style="margin:28px 0 8px">うまく動かないとき</h3>
+  <ul>
+   <li>止まったように見えたら、ページを読み込み直す</li>
+   <li>「この端末に保存しました」と出たら、電波のいい所で<b>同じID</b>のまま開き直すと、自動で送られます（別のIDに切り替えると送られません）</li>
+   <li>開かない・ログインできないときは、向井さんに連絡（向井さんのパソコンが止まっているかもしれません）</li>
+  </ul>
+  <p class="note">試用は数日だけです。終わると、このアプリのURLは使えなくなります。</p>
+ </div>
+</section>
+
+</body>
+</html>
